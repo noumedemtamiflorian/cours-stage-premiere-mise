@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  
+  <!-- Fond blanc propre imprimable -->
+  <rect x="0" y="0" width="1000" height="650" fill="#ffffff"/>
+  <rect x="10" y="10" width="980" height="630" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- En-tête -->
+  <rect x="10" y="10" width="980" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="980" height="28" fill="#0f172a"/>
+  <text x="500.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">SCHÉMA SYNOPTIQUE D'UNE MULTIFONCTION RICOH</text>
+  <text x="500.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Organisation fonctionnelle en 4 grands blocs — Jour 1 (Première MISE)</text>
+  
+  <!-- 1. BLOC ALIMENTATION -->
+  <g filter="url(#shadow)">
+    <rect x="295" y="108" width="410" height="120" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+    <rect x="295" y="108" width="410" height="34" rx="12" fill="#ea580c"/>
+    <rect x="295" y="128" width="410" height="14" fill="#ea580c"/>
+    <text x="500" y="131" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">1. BLOC ALIMENTATION</text>
+    <text x="500" y="165" text-anchor="middle" font-size="13.5" font-weight="600" fill="#7c2d12">Secteur 220 V  →  Basses tensions continues (DC)</text>
+    <text x="500" y="185" text-anchor="middle" font-size="12.5" fill="#475569">Fournit l'énergie électrique à toute la machine</text>
+    <rect x="355" y="196" width="290" height="24" rx="12" fill="#dc2626"/>
+    <text x="500" y="212" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">ZONE INTERNE RÉSERVÉE AU TECHNICIEN</text>
+  </g>
+
+  <!-- Flèche Alimentation -> Commande -->
+  <line x1="500" y1="228" x2="500" y2="294" stroke="#ea580c" stroke-width="4" marker-end="url(#arrowOrange)"/>
+  <rect x="514" y="246" width="132" height="24" rx="6" fill="#ffedd5" stroke="#fdba74" stroke-width="1"/>
+  <text x="580" y="262" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9a3412">Énergie électrique</text>
+
+  <!-- 2. BLOC COMMANDE -->
+  <g filter="url(#shadow)">
+    <rect x="335" y="298" width="330" height="142" rx="12" fill="#eff6ff" stroke="#1e3a8a" stroke-width="3"/>
+    <rect x="335" y="298" width="330" height="36" rx="12" fill="#1e3a8a"/>
+    <rect x="335" y="320" width="330" height="14" fill="#1e3a8a"/>
+    <text x="500" y="322" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">2. BLOC COMMANDE</text>
+    <!-- Icône puce simple -->
+    <rect x="478" y="345" width="44" height="30" rx="4" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="486" y1="339" x2="486" y2="345" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="500" y1="339" x2="500" y2="345" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="514" y1="339" x2="514" y2="345" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="486" y1="375" x2="486" y2="381" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="500" y1="375" x2="500" y2="381" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="514" y1="375" x2="514" y2="381" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="500" y="365" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">CPU</text>
+    <text x="500" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Cartes électroniques (« cerveau »)</text>
+    <text x="500" y="421" text-anchor="middle" font-size="12" fill="#334155">Reçoit les capteurs • Pilote les moteurs</text>
+  </g>
+
+  <!-- 3A. BLOC ENTRÉE -->
+  <g filter="url(#shadow)">
+    <rect x="35" y="294" width="235" height="150" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+    <rect x="35" y="294" width="235" height="36" rx="12" fill="#15803d"/>
+    <rect x="35" y="316" width="235" height="14" fill="#15803d"/>
+    <text x="152" y="317" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">3A. BLOC ENTRÉE</text>
+    <text x="152" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">Numérisation (Scanner)</text>
+    <text x="60" y="378" font-size="12.5" fill="#1e293b">• Chargeur auto (ADF)</text>
+    <text x="60" y="400" font-size="12.5" fill="#1e293b">• Grande vitre d'exposition</text>
+    <text x="60" y="422" font-size="12.5" fill="#1e293b">• Fente de lecture (ADF)</text>
+  </g>
+
+  <!-- Flèche Entrée -> Commande -->
+  <line x1="270" y1="369" x2="331" y2="369" stroke="#15803d" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  <text x="301" y="357" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">Image</text>
+  <text x="301" y="388" text-anchor="middle" font-size="10.5" fill="#15803d">numérique</text>
+
+  <!-- 4. BLOC INTERFACE -->
+  <g filter="url(#shadow)">
+    <rect x="730" y="294" width="235" height="150" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2.5"/>
+    <rect x="730" y="294" width="235" height="36" rx="12" fill="#0284c7"/>
+    <rect x="730" y="316" width="235" height="14" fill="#0284c7"/>
+    <text x="847" y="317" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">4. BLOC INTERFACE</text>
+    <text x="847" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#0c4a6e">Dialogue &amp; Réseau</text>
+    <text x="752" y="378" font-size="12.5" fill="#1e293b">• Panneau tactile (commandes)</text>
+    <text x="752" y="400" font-size="12.5" fill="#1e293b">• Port réseau RJ45 (Ethernet)</text>
+    <text x="752" y="422" font-size="12.5" fill="#1e293b">• Lien PC / Routeur / Mobile</text>
+  </g>
+
+  <!-- Flèche bidirectionnelle Commande <-> Interface -->
+  <line x1="670" y1="369" x2="725" y2="369" stroke="#0284c7" stroke-width="4" marker-start="url(#arrowBlue)" marker-end="url(#arrowBlue)"/>
+  <text x="698" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">Ordres &amp;</text>
+  <text x="698" y="388" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">données</text>
+
+  <!-- Flèche Commande -> Sortie -->
+  <line x1="500" y1="440" x2="500" y2="498" stroke="#6d28d9" stroke-width="4" marker-end="url(#arrowPurple)"/>
+  <rect x="514" y="456" width="144" height="24" rx="6" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1"/>
+  <text x="586" y="472" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b21a8">Ordres d'impression</text>
+
+  <!-- 3B. BLOC SORTIE -->
+  <g filter="url(#shadow)">
+    <rect x="170" y="502" width="660" height="122" rx="12" fill="#faf5ff" stroke="#6d28d9" stroke-width="2.5"/>
+    <rect x="170" y="502" width="660" height="36" rx="12" fill="#6d28d9"/>
+    <rect x="170" y="524" width="660" height="14" fill="#6d28d9"/>
+    <text x="500" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3B. BLOC SORTIE — IMPRESSION LASER COULEUR (CMJN)</text>
+
+    <!-- 3 sous-boîtes -->
+    <rect x="192" y="550" width="180" height="58" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.8"/>
+    <text x="282" y="574" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">Bacs papier &amp; Bypass</text>
+    <text x="282" y="594" text-anchor="middle" font-size="11.5" fill="#475569">Alimentation A4 / A3</text>
+
+    <rect x="394" y="550" width="212" height="58" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.8"/>
+    <text x="500" y="571" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">Toners CMJN &amp; Tambours</text>
+    <circle cx="452" cy="591" r="9" fill="#06b6d4" stroke="#0f172a" stroke-width="1"/>
+    <text x="452" y="595" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">C</text>
+    <circle cx="484" cy="591" r="9" fill="#db2777" stroke="#0f172a" stroke-width="1"/>
+    <text x="484" y="595" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">M</text>
+    <circle cx="516" cy="591" r="9" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+    <text x="516" y="595" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">J</text>
+    <circle cx="548" cy="591" r="9" fill="#1e293b" stroke="#0f172a" stroke-width="1"/>
+    <text x="548" y="595" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">N</text>
+
+    <rect x="628" y="550" width="180" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.8"/>
+    <text x="718" y="574" text-anchor="middle" font-size="12.5" font-weight="700" fill="#991b1b">Transfert &amp; Four</text>
+    <text x="718" y="594" text-anchor="middle" font-size="11.5" fill="#7f1d1d">Fixation 160–190 °C</text>
+  </g>
+
+</svg>

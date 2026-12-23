@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <defs><clipPath id="clipWire1"><rect x="330" y="174" width="28" height="154"/></clipPath><clipPath id="clipWire3"><rect x="414" y="174" width="28" height="154"/></clipPath><clipPath id="clipWire5"><rect x="498" y="174" width="28" height="154"/></clipPath><clipPath id="clipWire7"><rect x="582" y="174" width="28" height="154"/></clipPath></defs>
+  <!-- Fond blanc propre imprimable -->
+  <rect x="0" y="0" width="1000" height="580" fill="#ffffff"/>
+  <rect x="10" y="10" width="980" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- En-tête -->
+  <rect x="10" y="10" width="980" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="980" height="28" fill="#0f172a"/>
+  <text x="500.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">SERTISSAGE CÂBLE DROIT RJ45 — NORME T568B</text>
+  <text x="500.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Vue transparente de face, languette vers le bas — broches 1 à 8 de gauche à droite (Jour 4)</text>
+  
+  <!-- Corps transparent de la fiche RJ45 -->
+  <g filter="url(#shadow)">
+    <rect x="304" y="114" width="376" height="248" rx="18" fill="#e2e8f0" fill-opacity="0.55" stroke="#475569" stroke-width="3.5"/>
+    <!-- Languette cachée derrière (pointillée) -->
+    <rect x="430" y="346" width="124" height="36" rx="6" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+
+  <!-- 8 fils colorés -->
+  <rect x="334" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="344" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">1</text><rect x="330" y="174" width="28" height="154" fill="#ffffff"/><g clip-path="url(#clipWire1)"><polygon points="330,160 358,170 358,181 330,171" fill="#f97316"/><polygon points="330,182 358,192 358,203 330,193" fill="#f97316"/><polygon points="330,204 358,214 358,225 330,215" fill="#f97316"/><polygon points="330,226 358,236 358,247 330,237" fill="#f97316"/><polygon points="330,248 358,258 358,269 330,259" fill="#f97316"/><polygon points="330,270 358,280 358,291 330,281" fill="#f97316"/><polygon points="330,292 358,302 358,313 330,303" fill="#f97316"/><polygon points="330,314 358,324 358,335 330,325" fill="#f97316"/><polygon points="330,336 358,346 358,357 330,347" fill="#f97316"/></g><rect x="330" y="174" width="28" height="154" fill="none" stroke="#64748b" stroke-width="1.4"/><rect x="376" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="386" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">2</text><rect x="372" y="174" width="28" height="154" fill="#f97316" stroke="#334155" stroke-width="1.4"/><rect x="418" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="428" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">3</text><rect x="414" y="174" width="28" height="154" fill="#ffffff"/><g clip-path="url(#clipWire3)"><polygon points="414,160 442,170 442,181 414,171" fill="#16a34a"/><polygon points="414,182 442,192 442,203 414,193" fill="#16a34a"/><polygon points="414,204 442,214 442,225 414,215" fill="#16a34a"/><polygon points="414,226 442,236 442,247 414,237" fill="#16a34a"/><polygon points="414,248 442,258 442,269 414,259" fill="#16a34a"/><polygon points="414,270 442,280 442,291 414,281" fill="#16a34a"/><polygon points="414,292 442,302 442,313 414,303" fill="#16a34a"/><polygon points="414,314 442,324 442,335 414,325" fill="#16a34a"/><polygon points="414,336 442,346 442,357 414,347" fill="#16a34a"/></g><rect x="414" y="174" width="28" height="154" fill="none" stroke="#64748b" stroke-width="1.4"/><rect x="460" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="470" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">4</text><rect x="456" y="174" width="28" height="154" fill="#2563eb" stroke="#334155" stroke-width="1.4"/><rect x="502" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="512" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">5</text><rect x="498" y="174" width="28" height="154" fill="#ffffff"/><g clip-path="url(#clipWire5)"><polygon points="498,160 526,170 526,181 498,171" fill="#2563eb"/><polygon points="498,182 526,192 526,203 498,193" fill="#2563eb"/><polygon points="498,204 526,214 526,225 498,215" fill="#2563eb"/><polygon points="498,226 526,236 526,247 498,237" fill="#2563eb"/><polygon points="498,248 526,258 526,269 498,259" fill="#2563eb"/><polygon points="498,270 526,280 526,291 498,281" fill="#2563eb"/><polygon points="498,292 526,302 526,313 498,303" fill="#2563eb"/><polygon points="498,314 526,324 526,335 498,325" fill="#2563eb"/><polygon points="498,336 526,346 526,357 498,347" fill="#2563eb"/></g><rect x="498" y="174" width="28" height="154" fill="none" stroke="#64748b" stroke-width="1.4"/><rect x="544" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="554" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">6</text><rect x="540" y="174" width="28" height="154" fill="#16a34a" stroke="#334155" stroke-width="1.4"/><rect x="586" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="596" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">7</text><rect x="582" y="174" width="28" height="154" fill="#ffffff"/><g clip-path="url(#clipWire7)"><polygon points="582,160 610,170 610,181 582,171" fill="#78350f"/><polygon points="582,182 610,192 610,203 582,193" fill="#78350f"/><polygon points="582,204 610,214 610,225 582,215" fill="#78350f"/><polygon points="582,226 610,236 610,247 582,237" fill="#78350f"/><polygon points="582,248 610,258 610,269 582,259" fill="#78350f"/><polygon points="582,270 610,280 610,291 582,281" fill="#78350f"/><polygon points="582,292 610,302 610,313 582,303" fill="#78350f"/><polygon points="582,314 610,324 610,335 582,325" fill="#78350f"/><polygon points="582,336 610,346 610,357 582,347" fill="#78350f"/></g><rect x="582" y="174" width="28" height="154" fill="none" stroke="#64748b" stroke-width="1.4"/><rect x="628" y="128" width="20" height="46" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/><text x="638" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#422006">8</text><rect x="624" y="174" width="28" height="154" fill="#78350f" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Cale de serrage transparente + Gaine grise -->
+  <rect x="316" y="302" width="352" height="26" rx="4" fill="#94a3b8" fill-opacity="0.65" stroke="#334155" stroke-width="2"/>
+  <rect x="380" y="328" width="224" height="90" rx="8" fill="#64748b" stroke="#334155" stroke-width="2.5"/>
+  <text x="492" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">GAINE EXTÉRIEURE</text>
+
+  <!-- Annotations gauche -->
+  <rect x="36" y="128" width="220" height="58" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="146" y="153" text-anchor="middle" font-size="12.5" font-weight="700" fill="#854d0e">8 fils bien AU FOND</text>
+  <text x="146" y="172" text-anchor="middle" font-size="11.5" fill="#713f12">contre les broches dorées</text>
+  <line x1="256" y1="156" x2="298" y2="156" stroke="#b45309" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+
+  <rect x="36" y="286" width="220" height="58" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="146" y="311" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532d">Gaine RENTRÉE ici</text>
+  <text x="146" y="330" text-anchor="middle" font-size="11.5" fill="#166534">maintenue par la cale</text>
+  <line x1="256" y1="315" x2="310" y2="315" stroke="#15803d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Annotations droite -->
+  <rect x="726" y="152" width="234" height="72" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="843" y="178" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">SENS D'OBSERVATION</text>
+  <text x="843" y="198" text-anchor="middle" font-size="11.5" fill="#334155">Languette (clip) vers le BAS</text>
+  <text x="843" y="214" text-anchor="middle" font-size="11.5" fill="#334155">Lire de GAUCHE à DROITE</text>
+  <line x1="726" y1="190" x2="686" y2="190" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <rect x="726" y="274" width="234" height="66" rx="10" fill="#faf5ff" stroke="#6d28d9" stroke-width="2"/>
+  <text x="843" y="301" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">CÂBLE DROIT</text>
+  <text x="843" y="321" text-anchor="middle" font-size="11.5" fill="#334155">Même ordre T568B aux 2 bouts</text>
+
+  <!-- Bandeau ordre des 8 couleurs -->
+  
+    <rect x="92" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#f97316" stroke-width="2.2"/>
+    <circle cx="139" cy="460" r="13" fill="#f97316"/>
+    <text x="139" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+    <text x="139" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Blanc-Orange</text>
+    <rect x="194" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#f97316" stroke-width="2.2"/>
+    <circle cx="241" cy="460" r="13" fill="#f97316"/>
+    <text x="241" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+    <text x="241" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Orange</text>
+    <rect x="296" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.2"/>
+    <circle cx="343" cy="460" r="13" fill="#16a34a"/>
+    <text x="343" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+    <text x="343" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Blanc-Vert</text>
+    <rect x="398" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.2"/>
+    <circle cx="445" cy="460" r="13" fill="#2563eb"/>
+    <text x="445" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
+    <text x="445" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Bleu</text>
+    <rect x="500" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.2"/>
+    <circle cx="547" cy="460" r="13" fill="#2563eb"/>
+    <text x="547" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">5</text>
+    <text x="547" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Blanc-Bleu</text>
+    <rect x="602" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.2"/>
+    <circle cx="649" cy="460" r="13" fill="#16a34a"/>
+    <text x="649" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">6</text>
+    <text x="649" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Vert</text>
+    <rect x="704" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#78350f" stroke-width="2.2"/>
+    <circle cx="751" cy="460" r="13" fill="#78350f"/>
+    <text x="751" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">7</text>
+    <text x="751" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Blanc-Marron</text>
+    <rect x="806" y="438" width="94" height="72" rx="8" fill="#ffffff" stroke="#78350f" stroke-width="2.2"/>
+    <circle cx="853" cy="460" r="13" fill="#78350f"/>
+    <text x="853" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">8</text>
+    <text x="853" y="491" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Marron</text>
+
+  <rect x="200" y="528" width="600" height="34" rx="17" fill="#0f172a"/>
+  <text x="500" y="550" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">
+    Astuce : couper bien droit à ~1,3 cm hors de la gaine avant d'enfoncer dans la fiche RJ45
+  </text>
+
+</svg>

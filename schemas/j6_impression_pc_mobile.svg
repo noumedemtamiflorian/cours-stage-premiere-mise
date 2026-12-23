@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" font-family="Noto Sans, Liberation Sans, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Fond blanc propre -->
+  <rect x="0" y="0" width="1040" height="620" fill="#ffffff"/>
+  <rect x="10" y="10" width="1020" height="600" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- En-tête -->
+  <rect x="10" y="10" width="1020" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="1020" height="28" fill="#0f172a"/>
+  <text x="520" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">IMPRESSION PC (TCP 9100) &amp; MOBILE (RICOH SMART DEVICE CONNECTOR)</text>
+  <text x="520" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Comment le PC et le smartphone communiquent avec la Ricoh via le routeur d'atelier (Jour 6)</text>
+
+  <!-- ZONE GAUCHE : PC WINDOWS -->
+  <g filter="url(#shadow)">
+    <rect x="34" y="106" width="290" height="286" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+    <rect x="34" y="106" width="290" height="40" rx="14" fill="#1d4ed8"/>
+    <rect x="34" y="130" width="290" height="16" fill="#1d4ed8"/>
+    <text x="179" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">PC WINDOWS (POSTE)</text>
+
+    <!-- Étape 1 : Document -->
+    <rect x="64" y="164" width="230" height="46" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="179" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Document (Word / PDF / Image)</text>
+    <text x="179" y="201" text-anchor="middle" font-size="11" fill="#475569">L'utilisateur clique sur « Imprimer »</text>
+    <line x1="179" y1="210" x2="179" y2="232" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+    <!-- Étape 2 : Pilote Ricoh -->
+    <rect x="64" y="236" width="230" height="58" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="179" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Pilote Ricoh (Driver)</text>
+    <text x="179" y="275" text-anchor="middle" font-size="11.5" fill="#1e293b">« Traducteur » PC → Ricoh</text>
+    <text x="179" y="289" text-anchor="middle" font-size="10.5" fill="#475569">N&amp;B • Recto-verso • A4 / A3</text>
+    <line x1="179" y1="294" x2="179" y2="316" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+    <!-- Étape 3 : Port TCP 9100 -->
+    <rect x="64" y="320" width="230" height="52" rx="8" fill="#1e3a8a"/>
+    <text x="179" y="343" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Port TCP/IP standard : 9100</text>
+    <text x="179" y="361" text-anchor="middle" font-size="11" fill="#bfdbfe">Envoie vers l'IP fixe 192.168.1.50</text>
+  </g>
+
+  <!-- Flèche PC -> Routeur (Câble LAN) -->
+  <line x1="324" y1="248" x2="394" y2="248" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arrowBlue)"/>
+  <rect x="331" y="216" width="58" height="24" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="360" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">LAN 1</text>
+  <text x="360" y="268" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1e3a8a">RJ45</text>
+
+  <!-- ZONE CENTRE : ROUTEUR D'ATELIER -->
+  <g filter="url(#shadow)">
+    <rect x="398" y="168" width="244" height="160" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="3"/>
+    <text x="520" y="198" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">ROUTEUR D'ATELIER</text>
+    <rect x="424" y="210" width="192" height="28" rx="14" fill="#facc15"/>
+    <text x="520" y="229" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Passerelle : 192.168.1.1</text>
+
+    <!-- Ports LAN visuels -->
+    <rect x="424" y="254" width="84" height="44" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="466" y="274" text-anchor="middle" font-size="11.5" font-weight="700" fill="#facc15">Ports LAN</text>
+    <text x="466" y="290" text-anchor="middle" font-size="10" fill="#cbd5e1">Câbles RJ45</text>
+
+    <!-- Antenne Wi-Fi visuelle -->
+    <rect x="526" y="254" width="90" height="44" rx="6" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="571" y="274" text-anchor="middle" font-size="11.5" font-weight="700" fill="#86efac">Wi-Fi local</text>
+    <text x="571" y="290" text-anchor="middle" font-size="10" fill="#dcfce7">Même réseau</text>
+
+    <text x="520" y="317" text-anchor="middle" font-size="10.5" fill="#94a3b8">(Ne jamais utiliser le port WAN)</text>
+  </g>
+
+  <!-- Ondes Wi-Fi bidirectionnelles Routeur <-> Smartphone -->
+  <path d="M 656 226 Q 668 248 656 270" fill="none" stroke="#15803d" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 669 214 Q 686 248 669 282" fill="none" stroke="#15803d" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 682 203 Q 703 248 682 293" fill="none" stroke="#15803d" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="679" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">Wi-Fi</text>
+
+  <!-- ZONE DROITE : SMARTPHONE -->
+  <g filter="url(#shadow)">
+    <rect x="716" y="106" width="290" height="286" rx="14" fill="#faf5ff" stroke="#6d28d9" stroke-width="2.5"/>
+    <rect x="716" y="106" width="290" height="40" rx="14" fill="#6d28d9"/>
+    <rect x="716" y="130" width="290" height="16" fill="#6d28d9"/>
+    <text x="861" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">SMARTPHONE DE TEST</text>
+
+    <!-- Icône téléphone simple -->
+    <rect x="836" y="158" width="50" height="72" rx="8" fill="#1e293b"/>
+    <rect x="841" y="166" width="40" height="52" rx="3" fill="#ddd6fe"/>
+    <circle cx="861" cy="224" r="3" fill="#94a3b8"/>
+
+    <!-- Appli -->
+    <rect x="742" y="242" width="238" height="44" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+    <text x="861" y="261" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95">Ricoh Smart Device Connector</text>
+    <text x="861" y="278" text-anchor="middle" font-size="11" fill="#334155">Ajout par recherche ou IP fixe</text>
+
+    <!-- 2 flux : Impression & Scan -->
+    <rect x="742" y="296" width="238" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+    <text x="861" y="313" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14532d">Impression → document / photo</text>
+    <rect x="742" y="328" width="238" height="26" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="861" y="345" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">← Scan Ricoh vers téléphone</text>
+
+    <!-- Alerte 4G -->
+    <rect x="742" y="361" width="238" height="22" rx="11" fill="#dc2626"/>
+    <text x="861" y="376" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Pas en 4G/5G ni autre Wi-Fi !</text>
+  </g>
+
+  <!-- Flèche Routeur <-> Ricoh (LAN 2) -->
+  <line x1="520" y1="328" x2="520" y2="398" stroke="#15803d" stroke-width="4.5" marker-start="url(#arrowGreen)" marker-end="url(#arrowGreen)"/>
+  <rect x="532" y="352" width="110" height="24" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+  <text x="587" y="368" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14532d">Câble RJ45 • LAN 2</text>
+
+  <!-- EN BAS AU CENTRE : MULTIFONCTION RICOH -->
+  <g filter="url(#shadow)">
+    <rect x="330" y="402" width="380" height="114" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+    <!-- Icône imprimante -->
+    <rect x="364" y="424" width="68" height="14" rx="3" fill="#475569"/>
+    <rect x="356" y="438" width="84" height="44" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <rect x="368" y="460" width="60" height="12" fill="#94a3b8"/>
+
+    <text x="572" y="436" text-anchor="middle" font-size="15.5" font-weight="700" fill="#14532d">MULTIFONCTION RICOH</text>
+    <rect x="478" y="446" width="188" height="28" rx="14" fill="#15803d"/>
+    <text x="572" y="465" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">IP FIXE : 192.168.1.50</text>
+    <text x="572" y="494" text-anchor="middle" font-size="11.5" fill="#334155">Port d'impression : TCP 9100</text>
+    <text x="572" y="509" text-anchor="middle" font-size="10.5" fill="#64748b">MP C307 / C3003 / C4503 / C5503</text>
+  </g>
+
+  <!-- BANDEAU BAS : 4 VÉRIFICATIONS EN CAS D'ÉCHEC -->
+  <rect x="34" y="534" width="972" height="58" rx="12" fill="#0f172a"/>
+  <text x="520" y="556" text-anchor="middle" font-size="12" font-weight="700" fill="#facc15">EN CAS DE BLOCAGE D'IMPRESSION OU DE SCAN — 4 RÉFLEXES IMMÉDIATS</text>
+  <text x="520" y="578" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">
+    1. Smartphone sur le MÊME Wi-Fi (couper 4G)    •    2. Câble Ricoh sur port LAN    •    3. Bonne IP fixe    •    4. Test ping OK
+  </text>
+</svg>

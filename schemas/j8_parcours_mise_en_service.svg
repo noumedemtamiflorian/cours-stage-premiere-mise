@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1042" height="430" viewBox="0 0 1042 430" font-family="Noto Sans, Liberation Sans, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1042" height="430" fill="#ffffff"/>
+  <rect x="10" y="10" width="1022" height="410" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="10" y="10" width="1022" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="1022" height="28" fill="#0f172a"/>
+  <text x="521" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">PARCOURS DE MISE EN SERVICE COMPLÈTE À L'ATELIER (JOUR 8)</text>
+  <text x="521" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Les 5 étapes de l'épreuve pratique finale avant remise en main au « client »</text>
+  
+  <g filter="url(#shadow)">
+    <rect x="28" y="110" width="178" height="214" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-width="2.5"/>
+    <rect x="28" y="110" width="178" height="46" rx="14" fill="#0284c7"/>
+    <rect x="28" y="138" width="178" height="18" fill="#0284c7"/>
+    <circle cx="56" cy="133" r="14" fill="#ffffff"/>
+    <text x="56" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0284c7">1</text>
+    <text x="129.0" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">PRÉPARER</text>
+    <text x="117.0" y="188" text-anchor="middle" font-size="12" fill="#1e293b">Inspection extérieure</text>
+    <text x="117.0" y="212" text-anchor="middle" font-size="12" fill="#1e293b">Nettoyer vitre, fente</text>
+    <text x="117.0" y="236" text-anchor="middle" font-size="12" fill="#1e293b">ADF et rouleaux</text>
+    <text x="117.0" y="260" text-anchor="middle" font-size="12" fill="#1e293b">Niveaux toners CMJN</text>
+    <text x="117.0" y="284" text-anchor="middle" font-size="12" fill="#1e293b">N° série &amp; compteurs</text>
+  </g>  <line x1="206" y1="217" x2="227" y2="217" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+  <g filter="url(#shadow)">
+    <rect x="230" y="110" width="178" height="214" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+    <rect x="230" y="110" width="178" height="46" rx="14" fill="#15803d"/>
+    <rect x="230" y="138" width="178" height="18" fill="#15803d"/>
+    <circle cx="258" cy="133" r="14" fill="#ffffff"/>
+    <text x="258" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">2</text>
+    <text x="331.0" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">CONNECTER</text>
+    <text x="319.0" y="188" text-anchor="middle" font-size="12" fill="#1e293b">Câble RJ45 T568B</text>
+    <text x="319.0" y="212" text-anchor="middle" font-size="12" fill="#1e293b">testé et sain</text>
+    <text x="319.0" y="236" text-anchor="middle" font-size="12" fill="#1e293b">Brancher sur LAN</text>
+    <text x="319.0" y="260" text-anchor="middle" font-size="12" fill="#1e293b">Régler l'IP fixe</text>
+    <text x="319.0" y="284" text-anchor="middle" font-size="12" fill="#1e293b">Valider ping + Web</text>
+  </g>  <line x1="408" y1="217" x2="429" y2="217" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+  <g filter="url(#shadow)">
+    <rect x="432" y="110" width="178" height="214" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+    <rect x="432" y="110" width="178" height="46" rx="14" fill="#1d4ed8"/>
+    <rect x="432" y="138" width="178" height="18" fill="#1d4ed8"/>
+    <circle cx="460" cy="133" r="14" fill="#ffffff"/>
+    <text x="460" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">3</text>
+    <text x="533.0" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">TESTER</text>
+    <text x="521.0" y="188" text-anchor="middle" font-size="12" fill="#1e293b">Copie vitre &amp; ADF</text>
+    <text x="521.0" y="212" text-anchor="middle" font-size="12" fill="#1e293b">Impression PC :</text>
+    <text x="521.0" y="236" text-anchor="middle" font-size="12" fill="#1e293b">N&amp;B, couleur, R/V</text>
+    <text x="521.0" y="260" text-anchor="middle" font-size="12" fill="#1e293b">Ricoh Smart Device</text>
+    <text x="521.0" y="284" text-anchor="middle" font-size="12" fill="#1e293b">Imprimer &amp; Scanner</text>
+  </g>  <line x1="610" y1="217" x2="631" y2="217" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+  <g filter="url(#shadow)">
+    <rect x="634" y="110" width="178" height="214" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+    <rect x="634" y="110" width="178" height="46" rx="14" fill="#d97706"/>
+    <rect x="634" y="138" width="178" height="18" fill="#d97706"/>
+    <circle cx="662" cy="133" r="14" fill="#ffffff"/>
+    <text x="662" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d97706">4</text>
+    <text x="735.0" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">DÉPANNER</text>
+    <text x="723.0" y="188" text-anchor="middle" font-size="12" fill="#1e293b">Résoudre 2 à 3</text>
+    <text x="723.0" y="212" text-anchor="middle" font-size="12" fill="#1e293b">pannes simulées</text>
+    <text x="723.0" y="236" text-anchor="middle" font-size="12" fill="#1e293b">Méthode 5 étapes</text>
+    <text x="723.0" y="260" text-anchor="middle" font-size="12" fill="#1e293b">Remplir le cahier</text>
+    <text x="723.0" y="284" text-anchor="middle" font-size="12" fill="#1e293b">de maintenance</text>
+  </g>  <line x1="812" y1="217" x2="833" y2="217" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+  <g filter="url(#shadow)">
+    <rect x="836" y="110" width="178" height="214" rx="14" fill="#faf5ff" stroke="#6d28d9" stroke-width="2.5"/>
+    <rect x="836" y="110" width="178" height="46" rx="14" fill="#6d28d9"/>
+    <rect x="836" y="138" width="178" height="18" fill="#6d28d9"/>
+    <circle cx="864" cy="133" r="14" fill="#ffffff"/>
+    <text x="864" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6d28d9">5</text>
+    <text x="937.0" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">PRÉSENTER</text>
+    <text x="925.0" y="188" text-anchor="middle" font-size="12" fill="#1e293b">Simulation « client »</text>
+    <text x="925.0" y="212" text-anchor="middle" font-size="12" fill="#1e293b">Usage courant A4/A3</text>
+    <text x="925.0" y="236" text-anchor="middle" font-size="12" fill="#1e293b">Changer un toner</text>
+    <text x="925.0" y="260" text-anchor="middle" font-size="12" fill="#1e293b">Dégager un bourrage</text>
+    <text x="925.0" y="284" text-anchor="middle" font-size="12" fill="#1e293b">Impression mobile</text>
+  </g>
+  <rect x="28" y="348" width="986" height="58" rx="12" fill="#0f172a"/>
+  <text x="521" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#facc15">
+    SÉCURITÉ &amp; RIGUEUR — RAPPEL FINAL DE L'ATELIER
+  </text>
+  <text x="521" y="393" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">
+    Four refroidi   •   220 V / laser / mode SP interdits   •   Toner sans aspirateur ni soufflage   •   100 % à l'atelier &amp; rangement propre
+  </text>
+
+</svg>

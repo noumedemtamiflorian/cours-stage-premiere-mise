@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="478" viewBox="0 0 1000 478" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  
+  <!-- Fond blanc propre imprimable -->
+  <rect x="0" y="0" width="1000" height="478" fill="#ffffff"/>
+  <rect x="10" y="10" width="980" height="458" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- En-tête -->
+  <rect x="10" y="10" width="980" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="980" height="28" fill="#0f172a"/>
+  <text x="500.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">LES 5 ÉTAPES DU CYCLE D'IMPRESSION LASER COULEUR (CMJN)</text>
+  <text x="500.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Du chargement électrique du tambour jusqu'à la fixation à chaud dans le four (Jour 4)</text>
+  
+  <!-- Étape 1 : CHARGE -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="108" width="170" height="238" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="28" y="108" width="170" height="36" rx="12" fill="#1d4ed8"/>
+    <rect x="28" y="128" width="170" height="16" fill="#1d4ed8"/>
+    <text x="113" y="131" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">1. CHARGE</text>
+    <circle cx="113" cy="202" r="36" fill="#93c5fd" stroke="#1e3a8a" stroke-width="3"/>
+    <text x="113" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">− − −</text>
+    <text x="113" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">− − −</text>
+    <text x="113" y="206" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">Tambour</text>
+    <text x="113" y="272" text-anchor="middle" font-size="11.5" fill="#1e293b">Charge électrique</text>
+    <text x="113" y="290" text-anchor="middle" font-size="11.5" fill="#1e293b">uniforme déposée</text>
+    <text x="113" y="308" text-anchor="middle" font-size="11.5" fill="#1e293b">sur le tambour</text>
+  </g>
+  <line x1="198" y1="224" x2="219" y2="224" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <!-- Étape 2 : EXPOSITION -->
+  <g filter="url(#shadow)">
+    <rect x="223" y="108" width="170" height="238" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2.2"/>
+    <rect x="223" y="108" width="170" height="36" rx="12" fill="#d97706"/>
+    <rect x="223" y="128" width="170" height="16" fill="#d97706"/>
+    <text x="308" y="131" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">2. EXPOSITION</text>
+    <rect x="282" y="154" width="52" height="16" rx="4" fill="#dc2626"/>
+    <text x="308" y="166" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">LASER</text>
+    <line x1="308" y1="170" x2="308" y2="202" stroke="#ef4444" stroke-width="3" stroke-dasharray="4 3"/>
+    <circle cx="308" cy="214" r="30" fill="#fde68a" stroke="#92400e" stroke-width="3"/>
+    <text x="308" y="218" text-anchor="middle" font-size="10.5" font-weight="700" fill="#78350f">Image</text>
+    <text x="308" y="272" text-anchor="middle" font-size="11.5" fill="#1e293b">Le laser « dessine »</text>
+    <text x="308" y="290" text-anchor="middle" font-size="11.5" fill="#1e293b">l'image invisible</text>
+    <text x="308" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">(bloc laser interdit)</text>
+  </g>
+  <line x1="393" y1="224" x2="414" y2="224" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <!-- Étape 3 : DÉVELOPPEMENT -->
+  <g filter="url(#shadow)">
+    <rect x="418" y="108" width="170" height="238" rx="12" fill="#faf5ff" stroke="#6d28d9" stroke-width="2.2"/>
+    <rect x="418" y="108" width="170" height="36" rx="12" fill="#6d28d9"/>
+    <rect x="418" y="128" width="170" height="16" fill="#6d28d9"/>
+    <text x="503" y="131" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">3. DÉVELOPPEMENT</text>
+    <circle cx="468" cy="186" r="14" fill="#06b6d4" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="468" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">C</text>
+    <circle cx="504" cy="186" r="14" fill="#db2777" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="504" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">M</text>
+    <circle cx="540" cy="186" r="14" fill="#facc15" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="540" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">J</text>
+    <circle cx="504" cy="222" r="14" fill="#1e293b" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="504" y="227" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">N</text>
+    <text x="503" y="272" text-anchor="middle" font-size="11.5" fill="#1e293b">La poudre de toner</text>
+    <text x="503" y="290" text-anchor="middle" font-size="11.5" fill="#1e293b">se colle sur les zones</text>
+    <text x="503" y="308" text-anchor="middle" font-size="11.5" fill="#1e293b">exposées au laser</text>
+  </g>
+  <line x1="588" y1="224" x2="609" y2="224" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <!-- Étape 4 : TRANSFERT -->
+  <g filter="url(#shadow)">
+    <rect x="613" y="108" width="170" height="238" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2.2"/>
+    <rect x="613" y="108" width="170" height="36" rx="12" fill="#15803d"/>
+    <rect x="613" y="128" width="170" height="16" fill="#15803d"/>
+    <text x="698" y="131" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">4. TRANSFERT</text>
+    <rect x="640" y="176" width="116" height="26" rx="13" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+    <text x="698" y="193" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Courroie</text>
+    <line x1="698" y1="202" x2="698" y2="222" stroke="#15803d" stroke-width="3" marker-end="url(#arrowGreen)"/>
+    <rect x="650" y="226" width="96" height="22" rx="3" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+    <text x="698" y="241" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14532d">Feuille papier</text>
+    <text x="698" y="272" text-anchor="middle" font-size="11.5" fill="#1e293b">Les 4 couleurs CMJN</text>
+    <text x="698" y="290" text-anchor="middle" font-size="11.5" fill="#1e293b">sont transférées sur</text>
+    <text x="698" y="308" text-anchor="middle" font-size="11.5" fill="#1e293b">la feuille de papier</text>
+  </g>
+  <line x1="783" y1="224" x2="804" y2="224" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <!-- Étape 5 : FIXATION -->
+  <g filter="url(#shadow)">
+    <rect x="808" y="108" width="170" height="238" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+    <rect x="808" y="108" width="170" height="36" rx="12" fill="#dc2626"/>
+    <rect x="808" y="128" width="170" height="16" fill="#dc2626"/>
+    <text x="893" y="131" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">5. FIXATION</text>
+    <circle cx="893" cy="184" r="18" fill="#f97316" stroke="#991b1b" stroke-width="2.5"/>
+    <line x1="838" y1="204" x2="948" y2="204" stroke="#1e293b" stroke-width="4"/>
+    <circle cx="893" cy="224" r="18" fill="#ef4444" stroke="#991b1b" stroke-width="2.5"/>
+    <text x="893" y="272" text-anchor="middle" font-size="11.5" fill="#1e293b">Four (160–190 °C) :</text>
+    <text x="893" y="290" text-anchor="middle" font-size="11.5" fill="#1e293b">fond et presse le toner</text>
+    <text x="893" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991b1b">dans le papier</text>
+  </g>
+
+  <!-- Bandeau 3 réflexes diagnostic -->
+  <rect x="28" y="366" width="950" height="90" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="500" y="392" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">3 RÉFLEXES POUR SITUER UN DÉFAUT D'IMAGE SUR UNE PAGE DE TEST</text>
+  <rect x="46" y="406" width="292" height="36" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/>
+  <text x="192" y="429" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14532d">Copie seule  →  Scanner / fente ADF</text>
+  <rect x="354" y="406" width="292" height="36" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+  <text x="500" y="429" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4c1d95">1 seule couleur  →  Bloc de cette couleur</text>
+  <rect x="662" y="406" width="298" height="36" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="811" y="429" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991b1b">Répétition régulière  →  Rouleau / tambour</text>
+
+</svg>

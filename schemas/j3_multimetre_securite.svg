@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  
+  <!-- Fond blanc propre imprimable -->
+  <rect x="0" y="0" width="1000" height="640" fill="#ffffff"/>
+  <rect x="10" y="10" width="980" height="620" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- En-tête -->
+  <rect x="10" y="10" width="980" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="980" height="28" fill="#0f172a"/>
+  <text x="500.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">PRISE EN MAIN DU MULTIMÈTRE — 100 % SÉCURITÉ</text>
+  <text x="500.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Les 3 seules fonctions autorisées à l'atelier et les zones interdites (Jour 3)</text>
+  
+  <!-- Corps du multimètre -->
+  <g filter="url(#shadow)">
+    <rect x="355" y="102" width="290" height="462" rx="28" fill="#eab308" stroke="#a16207" stroke-width="4"/>
+    <rect x="373" y="120" width="254" height="426" rx="18" fill="#334155"/>
+    <!-- Écran LCD -->
+    <rect x="394" y="138" width="212" height="84" rx="8" fill="#cbd5e1" stroke="#0f172a" stroke-width="3"/>
+    <rect x="402" y="146" width="196" height="68" rx="5" fill="#d9f99d"/>
+    <text x="586" y="164" text-anchor="end" font-size="11" font-weight="700" fill="#365314">DC / AUTO</text>
+    <text x="586" y="200" text-anchor="end" font-size="34" font-weight="700" fill="#1a2e05">0.00 / OL</text>
+
+    <!-- Bouton OFF & graduations -->
+    <circle cx="500" cy="340" r="88" fill="#1e293b" stroke="#64748b" stroke-width="2.5"/>
+    <!-- Secteur autorisé vert/bleu -->
+    <text x="500" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">OFF</text>
+    <text x="562" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fde047">V⎓ 20V</text>
+    <text x="438" y="305" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fca5a5">V~ 220V</text>
+    <line x1="416" y1="294" x2="458" y2="313" stroke="#ef4444" stroke-width="3"/>
+    <text x="568" y="366" text-anchor="middle" font-size="13" font-weight="700" fill="#86efac">))) Bip</text>
+    <text x="434" y="366" text-anchor="middle" font-size="14" font-weight="700" fill="#93c5fd">Ω</text>
+
+    <!-- Molette centrale -->
+    <circle cx="500" cy="340" r="46" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="500" y1="340" x2="534" y2="306" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="500" cy="340" r="7" fill="#facc15"/>
+
+    <!-- Bornes en bas -->
+    <!-- 10A -->
+    <circle cx="422" cy="492" r="24" fill="#0f172a" stroke="#ef4444" stroke-width="4"/>
+    <circle cx="422" cy="492" r="10" fill="#334155"/>
+    <text x="422" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#fca5a5">10A</text>
+    <!-- Croix rouge sur 10A -->
+    <line x1="408" y1="478" x2="436" y2="506" stroke="#ef4444" stroke-width="4"/>
+    <line x1="436" y1="478" x2="408" y2="506" stroke="#ef4444" stroke-width="4"/>
+
+    <!-- COM -->
+    <circle cx="500" cy="492" r="24" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+    <circle cx="500" cy="492" r="10" fill="#020617"/>
+    <text x="500" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0">COM</text>
+
+    <!-- VΩmA -->
+    <circle cx="578" cy="492" r="24" fill="#0f172a" stroke="#ef4444" stroke-width="4"/>
+    <circle cx="578" cy="492" r="10" fill="#7f1d1d"/>
+    <text x="578" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#fecaca">VΩmA</text>
+  </g>
+
+  <!-- Cordons NOIR et ROUGE qui partent vers le bas -->
+  <path d="M 500 516 C 500 568, 462 572, 462 595" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 578 516 C 578 568, 616 572, 616 595" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+  <rect x="372" y="592" width="160" height="28" rx="14" fill="#0f172a"/>
+  <text x="452" y="611" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Cordon NOIR → COM</text>
+  <rect x="546" y="592" width="168" height="28" rx="14" fill="#dc2626"/>
+  <text x="630" y="611" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Cordon ROUGE → VΩ</text>
+
+  <!-- ANNOTATIONS GAUCHE -->
+  <!-- INTERDIT 220V -->
+  <rect x="32" y="196" width="276" height="82" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="170" y="220" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">INTERDIT PENDANT LE STAGE</text>
+  <text x="170" y="242" text-anchor="middle" font-size="12" fill="#7f1d1d">V~ 220 V (prise murale / secteur)</text>
+  <text x="170" y="262" text-anchor="middle" font-size="11.5" fill="#7f1d1d">Ne jamais tester le courant secteur !</text>
+  <line x1="308" y1="242" x2="404" y2="294" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <!-- Résistance Ω -->
+  <rect x="32" y="328" width="276" height="82" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="170" y="353" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">2. RÉSISTANCE (Ω)</text>
+  <text x="170" y="375" text-anchor="middle" font-size="12" fill="#1e293b">HORS TENSION uniquement</text>
+  <text x="170" y="395" text-anchor="middle" font-size="11.5" fill="#475569">0 Ω ≈ bon contact  •  OL = coupé</text>
+  <line x1="308" y1="368" x2="412" y2="365" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- Borne 10A interdite -->
+  <rect x="32" y="458" width="276" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="170" y="484" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">BORNE 10A INTERDITE</text>
+  <text x="170" y="506" text-anchor="middle" font-size="11.5" fill="#7f1d1d">Ne jamais y brancher le cordon rouge</text>
+  <line x1="308" y1="494" x2="394" y2="494" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <!-- ANNOTATIONS DROITE -->
+  <!-- Tension DC -->
+  <rect x="692" y="196" width="276" height="82" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2.5"/>
+  <text x="830" y="220" text-anchor="middle" font-size="13.5" font-weight="700" fill="#854d0e">3. TENSION CONTINUE (V⎓ 20V)</text>
+  <text x="830" y="242" text-anchor="middle" font-size="12" fill="#1e293b">Très basse tension uniquement</text>
+  <text x="830" y="262" text-anchor="middle" font-size="11.5" fill="#475569">Pile 1,5 V / 9 V • petit adaptateur DC</text>
+  <line x1="692" y1="242" x2="594" y2="294" stroke="#b45309" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+
+  <!-- Continuité Bip -->
+  <rect x="692" y="328" width="276" height="90" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+  <text x="830" y="353" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532d">1. CONTINUITÉ / BIP ( ))) )</text>
+  <text x="830" y="375" text-anchor="middle" font-size="12" fill="#1e293b">HORS TENSION uniquement</text>
+  <text x="830" y="395" text-anchor="middle" font-size="11.5" fill="#15803d" font-weight="600">BIP = fil / fusible BON</text>
+  <text x="830" y="411" text-anchor="middle" font-size="11.5" fill="#dc2626" font-weight="600">Silence + OL = COUPÉ</text>
+  <line x1="692" y1="368" x2="594" y2="365" stroke="#15803d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Remettre OFF -->
+  <rect x="692" y="458" width="276" height="72" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="830" y="484" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">APRÈS CHAQUE TEST</text>
+  <text x="830" y="506" text-anchor="middle" font-size="12" fill="#334155">Toujours remettre la molette sur OFF</text>
+
+</svg>

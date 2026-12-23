@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1040" height="580" fill="#ffffff"/>
+  <rect x="10" y="10" width="1020" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="10" y="10" width="1020" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="1020" height="28" fill="#0f172a"/>
+  <text x="520.0" y="42" text-anchor="middle" font-size="21.5" font-weight="700" fill="#ffffff">MÉTHODE DE DÉPANNAGE EN 5 ÉTAPES &amp; ARBRE D'ISOLATION</text>
+  <text x="520.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Raisonner avec méthode avant d'agir — ne jamais deviner au hasard (Jour 7)</text>
+  
+  <g filter="url(#shadow)">
+    <rect x="30" y="108" width="176" height="172" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+    <rect x="30" y="108" width="176" height="42" rx="12" fill="#1d4ed8"/>
+    <rect x="30" y="134" width="176" height="16" fill="#1d4ed8"/>
+    <circle cx="58" cy="129" r="14" fill="#ffffff"/>
+    <text x="58" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">1</text>
+    <text x="130.0" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">OBSERVER</text>
+    <text x="118.0" y="182" text-anchor="middle" font-size="12" fill="#1e293b">Lire le message écran</text>
+    <text x="118.0" y="206" text-anchor="middle" font-size="12" fill="#1e293b">Noter le code SC exact</text>
+    <text x="118.0" y="230" text-anchor="middle" font-size="12" fill="#1e293b">Écouter bruits / voyants</text>
+  </g>
+  <line x1="206" y1="194" x2="228" y2="194" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="231" y="108" width="176" height="172" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2.5"/>
+    <rect x="231" y="108" width="176" height="42" rx="12" fill="#0284c7"/>
+    <rect x="231" y="134" width="176" height="16" fill="#0284c7"/>
+    <circle cx="259" cy="129" r="14" fill="#ffffff"/>
+    <text x="259" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0284c7">2</text>
+    <text x="331.0" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">REPRODUIRE</text>
+    <text x="319.0" y="182" text-anchor="middle" font-size="12" fill="#1e293b">Faire un test simple</text>
+    <text x="319.0" y="206" text-anchor="middle" font-size="12" fill="#1e293b">Copie ou impression ?</text>
+    <text x="319.0" y="230" text-anchor="middle" font-size="12" fill="#1e293b">Vérifier par soi-même</text>
+  </g>
+  <line x1="407" y1="194" x2="429" y2="194" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="432" y="108" width="176" height="172" rx="12" fill="#faf5ff" stroke="#6d28d9" stroke-width="2.5"/>
+    <rect x="432" y="108" width="176" height="42" rx="12" fill="#6d28d9"/>
+    <rect x="432" y="134" width="176" height="16" fill="#6d28d9"/>
+    <circle cx="460" cy="129" r="14" fill="#ffffff"/>
+    <text x="460" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6d28d9">3</text>
+    <text x="532.0" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">ISOLER</text>
+    <text x="520.0" y="182" text-anchor="middle" font-size="12" fill="#1e293b">Chercher la vraie zone</text>
+    <text x="520.0" y="206" text-anchor="middle" font-size="12" fill="#1e293b">Se poser les 3 questions</text>
+    <text x="520.0" y="230" text-anchor="middle" font-size="12" fill="#1e293b">d'or ci-dessous</text>
+  </g>
+  <line x1="608" y1="194" x2="630" y2="194" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="633" y="108" width="176" height="172" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+    <rect x="633" y="108" width="176" height="42" rx="12" fill="#15803d"/>
+    <rect x="633" y="134" width="176" height="16" fill="#15803d"/>
+    <circle cx="661" cy="129" r="14" fill="#ffffff"/>
+    <text x="661" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">4</text>
+    <text x="733.0" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">CORRIGER</text>
+    <text x="721.0" y="182" text-anchor="middle" font-size="12" fill="#1e293b">Agir sur la cause</text>
+    <text x="721.0" y="206" text-anchor="middle" font-size="12" fill="#1e293b">Ne rien forcer</text>
+    <text x="721.0" y="230" text-anchor="middle" font-size="12" fill="#1e293b">Refaire un test complet</text>
+  </g>
+  <line x1="809" y1="194" x2="831" y2="194" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="834" y="108" width="176" height="172" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+    <rect x="834" y="108" width="176" height="42" rx="12" fill="#d97706"/>
+    <rect x="834" y="134" width="176" height="16" fill="#d97706"/>
+    <circle cx="862" cy="129" r="14" fill="#ffffff"/>
+    <text x="862" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d97706">5</text>
+    <text x="934.0" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">CONSIGNER</text>
+    <text x="922.0" y="182" text-anchor="middle" font-size="12" fill="#1e293b">Remplir la fiche du</text>
+    <text x="922.0" y="206" text-anchor="middle" font-size="12" fill="#1e293b">cahier de maintenance</text>
+    <text x="922.0" y="230" text-anchor="middle" font-size="12" fill="#1e293b">et faire viser</text>
+  </g>
+
+  <!-- Section Isolation rapide -->
+  <rect x="30" y="308" width="980" height="248" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="290" y="294" width="460" height="32" rx="16" fill="#0f172a"/>
+  <text x="520" y="315" text-anchor="middle" font-size="13.5" font-weight="700" fill="#facc15">
+    ÉTAPE 3 : LES 3 QUESTIONS D'OR POUR ISOLER UNE PANNE
+  </text>
+
+  <!-- Question 1 -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="344" width="298" height="190" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="2.2"/>
+    <rect x="52" y="344" width="298" height="36" rx="12" fill="#15803d"/>
+    <rect x="52" y="366" width="298" height="14" fill="#15803d"/>
+    <text x="201" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1. COPIE OU IMPRESSION ?</text>
+
+    <rect x="68" y="394" width="266" height="58" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+    <text x="201" y="416" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">Défaut en COPIE SEULE</text>
+    <text x="201" y="436" text-anchor="middle" font-size="11.5" fill="#166534">→ Scanner / vitre / fente du chargeur</text>
+
+    <rect x="68" y="462" width="266" height="58" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="201" y="484" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Défaut en COPIE + IMPRESSION</text>
+    <text x="201" y="504" text-anchor="middle" font-size="11.5" fill="#334155">→ Bloc impression, transfert ou four</text>
+  </g>
+
+  <!-- Question 2 -->
+  <g filter="url(#shadow)">
+    <rect x="371" y="344" width="298" height="190" rx="12" fill="#ffffff" stroke="#6d28d9" stroke-width="2.2"/>
+    <rect x="371" y="344" width="298" height="36" rx="12" fill="#6d28d9"/>
+    <rect x="371" y="366" width="298" height="14" fill="#6d28d9"/>
+    <text x="520" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2. 1 COULEUR OU LES 4 ?</text>
+
+    <rect x="387" y="394" width="266" height="58" rx="8" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.5"/>
+    <text x="520" y="416" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95">1 seule couleur (ex. Magenta)</text>
+    <text x="520" y="436" text-anchor="middle" font-size="11.5" fill="#5b21b6">→ Cartouche / tambour de cette couleur</text>
+
+    <rect x="387" y="462" width="266" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="520" y="484" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">Les 4 couleurs ou répétition</text>
+    <text x="520" y="504" text-anchor="middle" font-size="11.5" fill="#7f1d1d">→ Transfert, four, papier ou rouleau</text>
+  </g>
+
+  <!-- Question 3 -->
+  <g filter="url(#shadow)">
+    <rect x="690" y="344" width="298" height="190" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="690" y="344" width="298" height="36" rx="12" fill="#1d4ed8"/>
+    <rect x="690" y="366" width="298" height="14" fill="#1d4ed8"/>
+    <text x="839" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3. RÉSEAU OU MACHINE ?</text>
+
+    <rect x="706" y="394" width="266" height="58" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="839" y="416" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Copie OK, mais PC / mobile bloqué</text>
+    <text x="839" y="436" text-anchor="middle" font-size="11.5" fill="#1d4ed8">→ Câble LAN, IP, ping, Wi-Fi, pilote</text>
+
+    <rect x="706" y="462" width="266" height="58" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+    <text x="839" y="484" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Machine affiche un code SCxxx</text>
+    <text x="839" y="504" text-anchor="middle" font-size="11.5" fill="#78350f">→ Noter le code • Pas de mode SP !</text>
+  </g>
+
+</svg>

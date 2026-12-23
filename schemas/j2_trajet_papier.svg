@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="720" viewBox="0 0 820 720" font-family="Noto Sans, Liberation Sans, sans-serif">
+  
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  
+  <!-- Fond blanc propre imprimable -->
+  <rect x="0" y="0" width="820" height="720" fill="#ffffff"/>
+  <rect x="10" y="10" width="800" height="700" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- En-tête -->
+  <rect x="10" y="10" width="800" height="68" rx="14" fill="#0f172a"/>
+  <rect x="10" y="50" width="800" height="28" fill="#0f172a"/>
+  <text x="410.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">TRAJET COMPLET DU PAPIER DANS UNE RICOH</text>
+  <text x="410.0" y="65" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Étapes de déplacement de la feuille et repères courants des zones de bourrage (A, B, C, Z)</text>
+  
+  <g filter="url(#shadow)">
+    <rect x="115" y="102" width="470" height="56" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2.2"/>
+    <circle cx="150" cy="130.0" r="18" fill="#334155"/>
+    <text x="150" y="135.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">1</text>
+    <text x="184" y="126" font-size="14" font-weight="700" fill="#0f172a">BAC PAPIER</text>
+    <text x="184" y="145" font-size="12" fill="#334155">Pile de feuilles A4 ou A3 prête</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="117" width="52" height="26" rx="13" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="546" y="134" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Bac</text>
+  </g>
+  <line x1="350" y1="158" x2="350" y2="180" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="182" width="470" height="56" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+    <circle cx="150" cy="210.0" r="18" fill="#1d4ed8"/>
+    <text x="150" y="215.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">2</text>
+    <text x="184" y="206" font-size="14" font-weight="700" fill="#0f172a">PRISE PAPIER (Pick-up)</text>
+    <text x="184" y="225" font-size="12" fill="#334155">Le rouleau caoutchouc saisit la 1re feuille</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="197" width="52" height="26" rx="13" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="546" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">A</text>
+  </g>
+  <line x1="350" y1="238" x2="350" y2="260" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="262" width="470" height="56" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+    <circle cx="150" cy="290.0" r="18" fill="#1d4ed8"/>
+    <text x="150" y="295.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">3</text>
+    <text x="184" y="286" font-size="14" font-weight="700" fill="#0f172a">SÉPARATION</text>
+    <text x="184" y="305" font-size="12" fill="#334155">Empêche 2 feuilles de partir ensemble</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="277" width="52" height="26" rx="13" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="546" y="294" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">A</text>
+  </g>
+  <line x1="350" y1="318" x2="350" y2="340" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="342" width="470" height="56" rx="10" fill="#e0e7ff" stroke="#4338ca" stroke-width="2.2"/>
+    <circle cx="150" cy="370.0" r="18" fill="#4338ca"/>
+    <text x="150" y="375.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">4</text>
+    <text x="184" y="366" font-size="14" font-weight="700" fill="#0f172a">SYNCHRONISATION (Registre)</text>
+    <text x="184" y="385" font-size="12" fill="#334155">Aligne et cale la feuille au bon instant</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="357" width="52" height="26" rx="13" fill="#ffffff" stroke="#4338ca" stroke-width="1.5"/>
+    <text x="546" y="374" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4338ca">B</text>
+  </g>
+  <line x1="350" y1="398" x2="350" y2="420" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="422" width="470" height="56" rx="10" fill="#f3e8ff" stroke="#6d28d9" stroke-width="2.2"/>
+    <circle cx="150" cy="450.0" r="18" fill="#6d28d9"/>
+    <text x="150" y="455.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">5</text>
+    <text x="184" y="446" font-size="14" font-weight="700" fill="#0f172a">TRANSFERT D'IMAGE (CMJN)</text>
+    <text x="184" y="465" font-size="12" fill="#334155">Dépose les 4 poudres de couleur sur la feuille</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="437" width="52" height="26" rx="13" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="546" y="454" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6d28d9">B / C</text>
+  </g>
+  <line x1="350" y1="478" x2="350" y2="500" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="502" width="470" height="56" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2.2"/>
+    <circle cx="150" cy="530.0" r="18" fill="#dc2626"/>
+    <text x="150" y="535.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">6</text>
+    <text x="184" y="526" font-size="14" font-weight="700" fill="#0f172a">FOUR / FIXATION (160–190 °C)</text>
+    <text x="184" y="545" font-size="12" fill="#334155">Chaleur + pression : colle le toner (CHAUD !)</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="517" width="52" height="26" rx="13" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="546" y="534" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">Z</text>
+  </g>
+  <line x1="350" y1="558" x2="350" y2="580" stroke="#334155" stroke-width="3.5" marker-end="url(#arrowDark)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="582" width="470" height="56" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+    <circle cx="150" cy="610.0" r="18" fill="#15803d"/>
+    <text x="150" y="615.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">7</text>
+    <text x="184" y="606" font-size="14" font-weight="700" fill="#0f172a">SORTIE PAPIER</text>
+    <text x="184" y="625" font-size="12" fill="#334155">Feuille imprimée livrée dans le bac de sortie</text>
+    <!-- Badge zone bourrage -->
+    <rect x="520" y="597" width="52" height="26" rx="13" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+    <text x="546" y="614" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">Sortie</text>
+  </g>
+
+  <!-- Boucle Recto-Verso (Duplex) -->
+  <path d="M 585 610.0 L 690 610.0 Q 715 610.0 715 585.0 L 715 395.0 Q 715 370.0 690 370.0 L 591 370.0"
+        fill="none" stroke="#0284c7" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#arrowBlue)"/>
+  <g filter="url(#shadow)">
+    <rect x="642" y="425" width="146" height="84" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+    <text x="715" y="451" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0c4a6e">RETOUR</text>
+    <text x="715" y="468" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0c4a6e">RECTO-VERSO</text>
+    <text x="715" y="486" text-anchor="middle" font-size="10.5" fill="#0369a1">(Duplex)</text>
+    <text x="715" y="500" text-anchor="middle" font-size="10" fill="#475569">Retourne la feuille</text>
+  </g>
+
+  <!-- Légende latérale gauche -->
+  <rect x="26" y="102" width="74" height="536" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="63" y="340" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569" transform="rotate(-90 63 340)">SENS DE PASSAGE DU PAPIER  (NE PAS TIRER À CONTRESENS)</text>
+
+  <!-- Encadré Règle d'or -->
+  <rect x="26" y="654" width="768" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="410" y="681" text-anchor="middle" font-size="11.8" font-weight="700" fill="#92400e">
+    Règle d'or bourrage : tirer la feuille doucement dans le sens normal de passage, sans déchirer (four refroidi).
+  </text>
+
+</svg>
